@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "Seated Hammer Curls",
+    "muscles": [
+      "Biceps",
+      "Arms"
+    ]
+  },
+  "log": [
+    {
+      "date": "2026-12-13",
+      "timestamp": 1797180770039,
+      "sets": [
+        {
+          "weight": 37.5,
+          "reps": 10
+        },
+        {
+          "weight": 37.5,
+          "reps": 8
+        }
+      ]
+    }
+  ]
+}
