@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "title": "Incline Press (Plate Loaded)",
+    "muscles": [
+      "Chest"
+    ]
+  },
+  "log": [
+    {
+      "date": "2026-12-26",
+      "timestamp": 1798654445145,
+      "sets": [
+        {
+          "weight": 150,
+          "reps": 8
+        },
+        {
+          "weight": 135,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}

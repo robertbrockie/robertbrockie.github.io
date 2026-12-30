@@ -120,6 +120,10 @@
     "title": "Hack Squat"
   },
   {
+    "slug": "hammer-curls",
+    "title": "Hammer Curls"
+  },
+  {
     "slug": "hip-abductor",
     "title": "Hip Abductor"
   },
@@ -142,6 +146,10 @@
   {
     "slug": "incline-plate-loaded-press",
     "title": "Incline Plate Loaded Press"
+  },
+  {
+    "slug": "incline-press-plate-loaded",
+    "title": "Incline Press (Plate Loaded)"
   },
   {
     "slug": "incline-smith-press",

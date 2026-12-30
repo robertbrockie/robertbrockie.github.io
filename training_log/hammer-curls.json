@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "title": "Hammer Curls",
+    "muscles": [
+      "Biceps"
+    ]
+  },
+  "log": [
+    {
+      "date": "2026-12-26",
+      "timestamp": 1798654529452,
+      "sets": [
+        {
+          "weight": 35,
+          "reps": 10
+        },
+        {
+          "weight": 35,
+          "reps": 10
+        }
+      ]
+    }
+  ]
+}
