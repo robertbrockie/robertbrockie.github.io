@@ -1,0 +1,25 @@
+{
+  "metadata": {
+    "title": "Single Arm Seated Cable Pulldown",
+    "muscles": [
+      "Back",
+      "Lats"
+    ]
+  },
+  "log": [
+    {
+      "date": "2026-12-31",
+      "timestamp": 1798748801509,
+      "sets": [
+        {
+          "weight": 50,
+          "reps": 15
+        },
+        {
+          "weight": 55,
+          "reps": 14
+        }
+      ]
+    }
+  ]
+}

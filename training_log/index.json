@@ -304,6 +304,10 @@
     "title": "Seated Hammer Curls"
   },
   {
+    "slug": "seated-machine-chest-press",
+    "title": "Seated Machine Chest Press"
+  },
+  {
     "slug": "seated-pulldown-mid-grip",
     "title": "Seated Pulldown Mid-Grip"
   },
@@ -322,6 +326,10 @@
   {
     "slug": "shrugs",
     "title": "Shrugs"
+  },
+  {
+    "slug": "single-arm-seated-cable-pulldown",
+    "title": "Single Arm Seated Cable Pulldown"
   },
   {
     "slug": "single-leg-curl",

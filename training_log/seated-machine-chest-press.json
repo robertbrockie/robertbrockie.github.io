@@ -1,0 +1,24 @@
+{
+  "metadata": {
+    "title": "Seated Machine Chest Press",
+    "muscles": [
+      "Chest"
+    ]
+  },
+  "log": [
+    {
+      "date": "2026-12-31",
+      "timestamp": 1798748771642,
+      "sets": [
+        {
+          "weight": 225,
+          "reps": 12
+        },
+        {
+          "weight": 225,
+          "reps": 8
+        }
+      ]
+    }
+  ]
+}
